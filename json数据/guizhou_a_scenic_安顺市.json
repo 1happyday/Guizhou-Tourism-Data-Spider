@@ -1,0 +1,98 @@
+[
+  {
+    "﻿name": "云峰八寨",
+    "city": "安顺市",
+    "district": "西秀区",
+    "address": "云峰路与屯堡大道交叉口东南140米",
+    "lng": "106.097717",
+    "lat": "26.293569",
+    "level": "4A",
+    "rating": "3.9",
+    "opening_time": "",
+    "intro": ""
+  },
+  {
+    "﻿name": "云峰屯堡风景名胜区",
+    "city": "安顺市",
+    "district": "西秀区",
+    "address": "七眼桥镇云山村",
+    "lng": "106.087655",
+    "lat": "26.288673",
+    "level": "4A",
+    "rating": "4.5",
+    "opening_time": "",
+    "intro": ""
+  },
+  {
+    "﻿name": "兴伟石博园文化旅游景区",
+    "city": "安顺市",
+    "district": "西秀区",
+    "address": "迎宾路北100米",
+    "lng": "105.891141",
+    "lat": "26.231796",
+    "level": "4A",
+    "rating": "4.1",
+    "opening_time": "",
+    "intro": ""
+  },
+  {
+    "﻿name": "多彩万象旅游城",
+    "city": "安顺市",
+    "district": "西秀区",
+    "address": "西航大道",
+    "lng": "105.861885",
+    "lat": "26.214145",
+    "level": "4A",
+    "rating": "4.4",
+    "opening_time": "",
+    "intro": ""
+  },
+  {
+    "﻿name": "天龙屯堡景区",
+    "city": "安顺市",
+    "district": "平坝区",
+    "address": "天龙镇天龙村102省道与005县道交界处",
+    "lng": "106.168060",
+    "lat": "26.351844",
+    "level": "4A",
+    "rating": "4.5",
+    "opening_time": "",
+    "intro": ""
+  },
+  {
+    "﻿name": "旧州古镇",
+    "city": "安顺市",
+    "district": "西秀区",
+    "address": "旧州旅游专线",
+    "lng": "106.140375",
+    "lat": "26.249516",
+    "level": "4A",
+    "rating": "4.6",
+    "opening_time": "",
+    "intro": ""
+  },
+  {
+    "﻿name": "虹山湖公园",
+    "city": "安顺市",
+    "district": "西秀区",
+    "address": "虹山湖路",
+    "lng": "105.938558",
+    "lat": "26.256265",
+    "level": "4A",
+    "rating": "4.6",
+    "opening_time": "",
+    "intro": ""
+  },
+  {
+    "﻿name": "龙宫风景区",
+    "city": "安顺市",
+    "district": "西秀区",
+    "address": "兴龙路",
+    "lng": "105.885762",
+    "lat": "26.106874",
+    "level": "5A",
+    "rating": "4.6",
+    "opening_time": "",
+    "intro": ""
+  }
+]

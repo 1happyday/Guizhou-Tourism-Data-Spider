@@ -1,0 +1,62 @@
+[
+  {
+    "﻿name": "万山九丰农业博览园",
+    "city": "铜仁市",
+    "district": "万山区",
+    "address": "高楼坪侗族乡大树林村黄家组",
+    "lng": "109.168666",
+    "lat": "27.470466",
+    "level": "4A",
+    "rating": "4.0",
+    "opening_time": "",
+    "intro": ""
+  },
+  {
+    "﻿name": "乌江黎芝峡旅游景区",
+    "city": "铜仁市",
+    "district": "沿河土家族自治县",
+    "address": "思渠镇",
+    "lng": "108.500486",
+    "lat": "28.565206",
+    "level": "4A",
+    "rating": "4.0",
+    "opening_time": "",
+    "intro": ""
+  },
+  {
+    "﻿name": "佛顶山",
+    "city": "铜仁市",
+    "district": "石阡县",
+    "address": "坪山乡佛顶山生态旅游区",
+    "lng": "108.149722",
+    "lat": "27.323496",
+    "level": "4A",
+    "rating": "3.9",
+    "opening_time": "",
+    "intro": ""
+  },
+  {
+    "﻿name": "南庄风景区",
+    "city": "铜仁市",
+    "district": "沿河土家族自治县",
+    "address": "沙子街道南庄村",
+    "lng": "108.547429",
+    "lat": "28.556174",
+    "level": "4A",
+    "rating": "3.8",
+    "opening_time": "",
+    "intro": ""
+  },
+  {
+    "﻿name": "贵州佛顶山生态旅游区",
+    "city": "铜仁市",
+    "district": "石阡县",
+    "address": "[]",
+    "lng": "108.176295",
+    "lat": "27.340800",
+    "level": "4A",
+    "rating": "3.8",
+    "opening_time": "",
+    "intro": ""
+  }
+]
